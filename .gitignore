@@ -1,0 +1,19 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+# Datasets
+Datasets/
+datasets/
+
+# Model weights
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Results
+results/
